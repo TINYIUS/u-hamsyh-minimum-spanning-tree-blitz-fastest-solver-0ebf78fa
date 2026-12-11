@@ -54,7 +54,7 @@ def main():
         total = 0
         taken = 0
         need = n - 1
-        for w, u, v in edges:
+        for wt, u, v in edges:
             ru = u
             while parent[ru] != ru:
                 parent[ru] = parent[parent[ru]]
@@ -68,7 +68,7 @@ def main():
                     ru, rv = rv, ru
                 parent[rv] = ru
                 size[ru] += size[rv]
-                total += w
+                total += wt
                 taken += 1
                 if taken == need:
                     break
